@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BoardView · X870E AERO X3D DARK WOOD</title>
+<link rel="icon" href="./icons/brand.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<main id="stage">
+ <canvas id="model" aria-label="主板三维模型，可拖动旋转或双击组件聚焦"></canvas>
+ <div id="loading" role="status">正在载入主板模型…</div>
+ <section id="product">
+  <div class="brand">GIGABYTE</div>
+  <h1>X870E AERO X3D</h1>
+  <div class="finish"><span></span>DARK WOOD</div>
+ </section>
+ <div id="zoom" class="glass">
+  <button id="plus" data-icon="plus" title="放大"></button>
+  <button id="minus" data-icon="minus" title="缩小"></button>
+  <hr>
+  <button id="fit" data-icon="focus-2" title="适合窗口"></button>
+ </div>
+ <canvas id="axis" width="216" height="216" aria-label="空间方向，点击坐标轴切换视角"></canvas>
+ <div id="tip" hidden></div>
+</main>
+<header>
+ <div id="logo"><i data-icon="brand"></i>BoardView</div>
+ <nav>
+  <button id="library" class="glass" data-icon="layout-sidebar-right" title="组件列表">组件列表</button>
+  <button class="glass" id="help" data-icon="help" title="操作指南"></button>
+  <button class="glass" id="fullscreen" data-icon="arrows-maximize" title="全屏展示"></button>
+ </nav>
+</header>
+<aside id="panel" class="glass" hidden>
+ <div class="row"><button id="back" data-icon="chevron-left" title="返回列表" hidden></button><strong id="heading">组件列表</strong><button id="close" data-icon="x" title="关闭"></button></div>
+ <div id="listing">
+  <label><i data-icon="search"></i><input id="search" type="search" placeholder="搜索名称或接口编号" autocomplete="off"></label>
+  <div id="groups"></div>
+ </div>
+ <div id="detail" hidden></div>
+</aside>
+<div id="guide" class="glass" hidden>
+ <div class="row"><strong>操作指南</strong><button data-icon="x" id="dismiss" title="关闭"></button></div>
+ <dl><dt>旋转</dt><dd>左键拖动 / 单指滑动</dd><dt>平移</dt><dd>右键拖动 / 双指滑动</dd><dt>缩放</dt><dd>滚轮 / 双指捏合</dd><dt>查看详情</dt><dd>点击组件</dd><dt>聚焦</dt><dd>双击组件</dd><dt>切换方向</dt><dd>点击坐标轴或视角菜单</dd><dt>复位</dt><dd>按 R 键</dd></dl>
+ <p>尺寸以毫米表示。板幅来自厂商规格，组件位置和高度为图像估算。拆装动画仅演示分层关系。</p>
+</div>
+<div id="tips"><span><i data-icon="mouse"></i>拖动旋转</span><span>滚轮缩放</span><span>双击聚焦</span></div>
+<footer>
+ <div id="views" class="glass" hidden></div>
+ <div id="explodePanel" class="glass" hidden><span>分离距离</span><input id="spacing" type="range" min="0" max="100" value="70"><output>70%</output></div>
+ <div id="toolbar" class="glass">
+  <button id="view" data-icon="box"><b>自由视角</b><i data-icon="chevron-down"></i></button>
+  <em></em>
+  <button id="proj" data-icon="perspective"><b>透视</b></button>
+  <em></em>
+  <button id="explode" data-icon="stack-2"><b>爆炸视图</b></button>
+  <em></em>
+  <button id="reset" data-icon="rotate-2"><b>复位</b></button>
+ </div>
+</footer>
+<script type="module" src="./app.js"></script>
+</body></html>

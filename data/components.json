@@ -1,0 +1,821 @@
+{
+  "PCB": {
+    "name": "ATX 主板基板",
+    "category": "基板与背板",
+    "description": "八层印刷电路板，九个机箱固定孔。坐标原点位于正面左上角。",
+    "source": "官方规格、ATX 2.2 图 3、02 与 05",
+    "accuracy": "板幅及孔位采用标称值，板厚为估算"
+  },
+  "BACK": {
+    "name": "AERO 金属背板",
+    "category": "基板与背板",
+    "description": "大面积开窗避让插座背部，纵向加强筋沿后置接口排列。",
+    "source": "05 背面",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "RETENTION": {
+    "name": "AM5 背部固定板",
+    "category": "基板与背板",
+    "description": "金属承力板，中央和两端开窗。",
+    "source": "05 背面",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "AM5": {
+    "name": "AM5 处理器插槽",
+    "category": "处理器与内存",
+    "description": "空置的 LGA 插座。触点为分区阵列，未逐针校验。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ILM": {
+    "name": "CPU 金属压框",
+    "category": "处理器与内存",
+    "description": "带中央开窗、定位耳、铰链和侧边锁杆。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "BRACKET0": {
+    "name": "散热器扣具 · 上",
+    "category": "处理器与内存",
+    "description": "两端螺钉连接插座背板，中部设卡钩。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "BRACKET1": {
+    "name": "散热器扣具 · 下",
+    "category": "处理器与内存",
+    "description": "两端螺钉连接插座背板，中部设卡钩。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "DDR5_A1": {
+    "name": "DDR5 内存槽 A1",
+    "category": "处理器与内存",
+    "description": "双通道 DDR5，位于 A 通道。槽内设防反插隔断和两端锁扣。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "DDR5_A2": {
+    "name": "DDR5 内存槽 A2",
+    "category": "处理器与内存",
+    "description": "双通道 DDR5，位于 A 通道。槽内设防反插隔断和两端锁扣。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "DDR5_B1": {
+    "name": "DDR5 内存槽 B1",
+    "category": "处理器与内存",
+    "description": "双通道 DDR5，位于 B 通道。槽内设防反插隔断和两端锁扣。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "DDR5_B2": {
+    "name": "DDR5 内存槽 B2",
+    "category": "处理器与内存",
+    "description": "双通道 DDR5，位于 B 通道。槽内设防反插隔断和两端锁扣。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCIEX16": {
+    "name": "PCIe 5.0 ×16",
+    "category": "扩展与存储",
+    "description": "首选显卡插槽，带加强外壳。与第二槽共享带宽。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCIEX8": {
+    "name": "PCIe 5.0 ×8",
+    "category": "扩展与存储",
+    "description": "全长插槽，电气带宽最高 ×8，受处理器型号限制。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCIEX4": {
+    "name": "PCIe 4.0 ×4",
+    "category": "扩展与存储",
+    "description": "芯片组提供通道，全长插槽，电气带宽最高 ×4。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "LATCH": {
+    "name": "显卡快拆按钮",
+    "category": "扩展与存储",
+    "description": "与主显卡插槽的锁扣联动。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "M2A_CPU": {
+    "name": "M.2 · M2A_CPU",
+    "category": "扩展与存储",
+    "description": "处理器直连，最高 PCIe 5.0。M 键接口与固定柱，支持 2280。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "M2B_CPU": {
+    "name": "M.2 · M2B_CPU",
+    "category": "扩展与存储",
+    "description": "处理器直连，最高 PCIe 5.0。M 键接口与固定柱，支持 2280。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "M2C_SB": {
+    "name": "M.2 · M2C_SB",
+    "category": "扩展与存储",
+    "description": "芯片组连接，最高 PCIe 4.0。M 键接口与固定柱，支持 2280。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "M2D_SB": {
+    "name": "M.2 · M2D_SB",
+    "category": "扩展与存储",
+    "description": "芯片组连接，最高 PCIe 4.0。M 键接口与固定柱，支持 2280。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SATA0": {
+    "name": "SATA 6 Gb/s · 0 / 2",
+    "category": "扩展与存储",
+    "description": "双层侧向接口，用于 SATA 存储设备。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SATA1": {
+    "name": "SATA 6 Gb/s · 1 / 3",
+    "category": "扩展与存储",
+    "description": "双层侧向接口，用于 SATA 存储设备。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "IO_COVER": {
+    "name": "AERO 木纹 I/O 装甲",
+    "category": "散热与装甲",
+    "description": "后置接口上方的深色木纹饰面与金属侧壁。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "VRM_L": {
+    "name": "AERO 供电散热装甲",
+    "category": "散热与装甲",
+    "description": "纵向散热器，带 AERO 拉丝面板、侧鳍片和底部导热结构。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "VRM_T": {
+    "name": "顶部供电散热片",
+    "category": "散热与装甲",
+    "description": "两级台阶散热块，底面对应上排供电模块。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "AUDIO_COVER": {
+    "name": "音频区木纹护罩",
+    "category": "散热与装甲",
+    "description": "下段木纹饰板及两处机箱螺柱避让孔。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "GUARD_A": {
+    "name": "M.2 主散热片",
+    "category": "散热与装甲",
+    "description": "覆盖 M2A_CPU，左端有起伏条纹，右端设有快拆拉片。",
+    "source": "02 外形，03、04 斜视拟合",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "GUARD_B": {
+    "name": "M.2 联合散热片",
+    "category": "散热与装甲",
+    "description": "覆盖下方三组 M.2 接口，含波纹饰面。",
+    "source": "02 外形，03、04 斜视拟合",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCH_COVER": {
+    "name": "芯片组散热装甲",
+    "category": "散热与装甲",
+    "description": "覆盖双芯片组，带侧边缺口、固定件和下沿装饰条。",
+    "source": "02 外形，03、04 斜视拟合",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCH0": {
+    "name": "AMD X870E 芯片组 1",
+    "category": "芯片与供电",
+    "description": "芯片组封装及顶部导热接触面。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PCH1": {
+    "name": "AMD X870E 芯片组 2",
+    "category": "芯片与供电",
+    "description": "芯片组封装及顶部导热接触面。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "M_BIOS": {
+    "name": "BIOS 闪存",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ITE": {
+    "name": "iTE Super I/O",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ASMEDIA": {
+    "name": "ASMedia USB4 控制器",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "LAN1": {
+    "name": "Realtek 5GbE 控制器 1",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "LAN2": {
+    "name": "Realtek 5GbE 控制器 2",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CODEC": {
+    "name": "音频编解码芯片",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "HUB": {
+    "name": "USB 3.2 集线器",
+    "category": "芯片与供电",
+    "description": "位置由主板配置图推算，封装细节待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PHASE0": {
+    "name": "左排 VRM 供电级",
+    "category": "芯片与供电",
+    "description": "16+2+2 相供电设计。电感与功率级按散热区分组估算，排布待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "PHASE1": {
+    "name": "上排 VRM 供电级",
+    "category": "芯片与供电",
+    "description": "16+2+2 相供电设计。电感与功率级按散热区分组估算，排布待确认。",
+    "source": "手册第 4 页，遮挡区估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "EPS0": {
+    "name": "CPU 供电 · 8 pin 1",
+    "category": "芯片与供电",
+    "description": "处理器 12 V 辅助供电，双排带键位。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "EPS1": {
+    "name": "CPU 供电 · 8 pin 2",
+    "category": "芯片与供电",
+    "description": "处理器 12 V 辅助供电，双排带键位。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ATX": {
+    "name": "ATX 主供电 · 24 pin",
+    "category": "芯片与供电",
+    "description": "主板供电插座，双排十二列，带卡扣。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "BAT": {
+    "name": "CMOS 电池",
+    "category": "芯片与供电",
+    "description": "纽扣电池、绝缘底座与金属弹片。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP1": {
+    "name": "滤波电容 1",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP2": {
+    "name": "滤波电容 2",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP3": {
+    "name": "滤波电容 3",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP4": {
+    "name": "滤波电容 4",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP5": {
+    "name": "滤波电容 5",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP6": {
+    "name": "滤波电容 6",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP7": {
+    "name": "滤波电容 7",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP8": {
+    "name": "滤波电容 8",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP9": {
+    "name": "滤波电容 9",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP10": {
+    "name": "滤波电容 10",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP11": {
+    "name": "滤波电容 11",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP12": {
+    "name": "滤波电容 12",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP13": {
+    "name": "滤波电容 13",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP14": {
+    "name": "滤波电容 14",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP15": {
+    "name": "滤波电容 15",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP16": {
+    "name": "滤波电容 16",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP17": {
+    "name": "滤波电容 17",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP18": {
+    "name": "滤波电容 18",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP19": {
+    "name": "音频电容 19",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP20": {
+    "name": "音频电容 20",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP21": {
+    "name": "音频电容 21",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP22": {
+    "name": "音频电容 22",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP23": {
+    "name": "滤波电容 23",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP24": {
+    "name": "滤波电容 24",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CAP25": {
+    "name": "滤波电容 25",
+    "category": "芯片与供电",
+    "description": "金属圆柱封装与绝缘底座，容量未标定。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "DB_PORT": {
+    "name": "双位诊断数码管",
+    "category": "板载接口与指示",
+    "description": "两位七段显示器。图案取自产品图，不代表运行状态。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "F_HDMI": {
+    "name": "板载 HDMI",
+    "category": "板载接口与指示",
+    "description": "朝向主板右侧的 HDMI 接口。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FU3C_20G": {
+    "name": "前置 USB-C 接口",
+    "category": "板载接口与指示",
+    "description": "USB 3.2 Gen 2×2 前置连接器。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FU3A_5G_1": {
+    "name": "侧向 USB 3.2 插座",
+    "category": "板载接口与指示",
+    "description": "侧向双排针座。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CPU_OPT": {
+    "name": "CPU OPT 排针",
+    "category": "板载接口与指示",
+    "description": "板载 CPU_OPT 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CPU_FAN": {
+    "name": "CPU FAN 排针",
+    "category": "板载接口与指示",
+    "description": "板载 CPU_FAN 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FAN6_PUMP": {
+    "name": "FAN6 PUMP 排针",
+    "category": "板载接口与指示",
+    "description": "板载 FAN6_PUMP 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ARGB_V2_2": {
+    "name": "ARGB V2 2 排针",
+    "category": "板载接口与指示",
+    "description": "板载 ARGB_V2_2 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "EC_TEMP2": {
+    "name": "EC TEMP2 排针",
+    "category": "板载接口与指示",
+    "description": "板载 EC_TEMP2 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "EC_TEMP1": {
+    "name": "EC TEMP1 排针",
+    "category": "板载接口与指示",
+    "description": "板载 EC_TEMP1 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "F_AUDIO": {
+    "name": "F AUDIO 排针",
+    "category": "板载接口与指示",
+    "description": "板载 F_AUDIO 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ARGB_V2_3": {
+    "name": "ARGB V2 3 排针",
+    "category": "板载接口与指示",
+    "description": "板载 ARGB_V2_3 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ARGB_V2_1": {
+    "name": "ARGB V2 1 排针",
+    "category": "板载接口与指示",
+    "description": "板载 ARGB_V2_1 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "LED_C": {
+    "name": "LED C 排针",
+    "category": "板载接口与指示",
+    "description": "板载 LED_C 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "ESPI_DB": {
+    "name": "ESPI DB 排针",
+    "category": "板载接口与指示",
+    "description": "板载 ESPI_DB 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SPI_TPM": {
+    "name": "SPI TPM 排针",
+    "category": "板载接口与指示",
+    "description": "板载 SPI_TPM 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SYS_FAN1": {
+    "name": "SYS FAN1 排针",
+    "category": "板载接口与指示",
+    "description": "板载 SYS_FAN1 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FUSB_2": {
+    "name": "FUSB 2 排针",
+    "category": "板载接口与指示",
+    "description": "板载 FUSB_2 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FUSB_1": {
+    "name": "FUSB 1 排针",
+    "category": "板载接口与指示",
+    "description": "板载 FUSB_1 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FU3A_5G_2": {
+    "name": "FU3A 5G 2 排针",
+    "category": "板载接口与指示",
+    "description": "板载 FU3A_5G_2 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SYS_FAN2": {
+    "name": "SYS FAN2 排针",
+    "category": "板载接口与指示",
+    "description": "板载 SYS_FAN2 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SYS_FAN3": {
+    "name": "SYS FAN3 排针",
+    "category": "板载接口与指示",
+    "description": "板载 SYS_FAN3 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "F_PANEL": {
+    "name": "F PANEL 排针",
+    "category": "板载接口与指示",
+    "description": "板载 F_PANEL 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "FAN5_PUMP": {
+    "name": "FAN5 PUMP 排针",
+    "category": "板载接口与指示",
+    "description": "板载 FAN5_PUMP 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SYS_FAN4": {
+    "name": "SYS FAN4 排针",
+    "category": "板载接口与指示",
+    "description": "板载 SYS_FAN4 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "CLR_CMOS": {
+    "name": "CLR CMOS 排针",
+    "category": "板载接口与指示",
+    "description": "板载 CLR_CMOS 连接点。针脚示意，请按手册核对接线。",
+    "source": "02 正投影",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SHIELD": {
+    "name": "一体式 I/O 挡板",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 一体式 I/O 挡板。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "HDMI": {
+    "name": "HDMI 输出",
+    "category": "后置 I/O",
+    "description": "后置接口区 · HDMI 输出。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "KEY0": {
+    "name": "重启 按键",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 重启 按键。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "KEY1": {
+    "name": "电源 按键",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 电源 按键。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "KEY2": {
+    "name": "清除 CMOS 按键",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 清除 CMOS 按键。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "KEY3": {
+    "name": "Q-Flash Plus 按键",
+    "category": "后置 I/O",
+    "description": "后置接口区 · Q-Flash Plus 按键。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB0": {
+    "name": "USB-A 10 Gb/s · 1",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 10 Gb/s · 1。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB1": {
+    "name": "USB-A 10 Gb/s · 2",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 10 Gb/s · 2。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB2": {
+    "name": "USB-A 10 Gb/s · 3",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 10 Gb/s · 3。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB3": {
+    "name": "USB-A 10 Gb/s · 4",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 10 Gb/s · 4。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB4": {
+    "name": "USB-A 10 Gb/s · 5",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 10 Gb/s · 5。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB5": {
+    "name": "USB-A 5 Gb/s · 6",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 5 Gb/s · 6。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB6": {
+    "name": "USB-A 5 Gb/s · 7",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 5 Gb/s · 7。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "USB7": {
+    "name": "USB-A 5 Gb/s · 8",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-A 5 Gb/s · 8。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "TYPEC0": {
+    "name": "USB4 / DP · 1",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB4 / DP · 1。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "TYPEC1": {
+    "name": "USB4 / DP · 2",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB4 / DP · 2。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "TYPEC2": {
+    "name": "USB-C 20 Gb/s",
+    "category": "后置 I/O",
+    "description": "后置接口区 · USB-C 20 Gb/s。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "RJ45_0": {
+    "name": "5GbE 网口 1",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 5GbE 网口 1。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "RJ45_1": {
+    "name": "5GbE 网口 2",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 5GbE 网口 2。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "WIFI": {
+    "name": "Wi-Fi 天线接口",
+    "category": "后置 I/O",
+    "description": "后置接口区 · Wi-Fi 天线接口。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "LINE_OUT": {
+    "name": "音频输出",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 音频输出。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "MIC": {
+    "name": "麦克风输入",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 麦克风输入。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  },
+  "SPDIF": {
+    "name": "光纤音频输出",
+    "category": "后置 I/O",
+    "description": "后置接口区 · 光纤音频输出。面板开口依据 06 图定位。",
+    "source": "06 接口正视，深度估算",
+    "accuracy": "位置、外形与高度为估算"
+  }
+}
